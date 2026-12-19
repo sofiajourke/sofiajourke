@@ -3,10 +3,9 @@
 ---
 
 - 🇲🇾 From Malaysia
-- 🎓 Computer Science (Software Engineering) student @ **UMPSA**
+- 🎓 Computer Science (Software Engineering) student
 - 📱 Interested in **web & mobile app development**
-- 🌱 Currently learning **React Native** and **TypeScript**
-- 🚧 First projects coming soon. Stay tuned!
+- 🌱 Currently learning **React Native**
 
 ---
 
